@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**junaid-io/junaid-io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <h1>Junaid Hussain</h1>
+  
+  [Website](https://junaid-io.github.io/junaid-portfolio/) • [in/junaidhussain2049/](https://www.linkedin.com/in/junaidhussain2049/) • [junaidhussain2077@gmail.com](mailto:junaidhussain2077@gmail.com)
+  
+  B.S. in Computer Science @ Illinois Institute of Technology<br/>
+  Data Analytics Alumni @ COOP Careers<br/>
+  Volunteer Esports Coach<br/><br/>
+  I love beyblades, gaming, nature photography, and film!
+  <br/><br/>
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=junaid-io&layout=compact&hide_values=true&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=junaid-io&layout=compact&hide_values=true&theme=dark_github)
+</div>
